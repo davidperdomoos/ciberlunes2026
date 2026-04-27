@@ -1,0 +1,358 @@
+@import url('https://fonts.googleapis.com/css2?family=Rum+Raisin&display=swap');
+*{
+   box-sizing: border-box;
+}
+body {
+     background-color: bisque;
+     /*background-image: url(../img/cora.png);
+     background-repeat: no-repeat;
+     background-position: right bottom;*/
+     background-image: url(../img/textura.jpg);
+     background-size: cover;
+     /* Permalink - use to edit and share this gradient: https://colorzilla.com/gradient-editor/#cb60b3+0,c146a1+50,a80077+51,db36a4+100;Pink+Gloss */
+
+
+ }
+.todo{
+   background-color: rgba(255,255,255,0.9);
+   max-width: 1200px;
+   margin: 50px auto;
+}
+ 
+ h1 {
+     text-align: center;
+     text-transform: uppercase;
+     color: chocolate;
+     text-shadow: 0 0 5px #000000;
+      font-family: "Rum Raisin", sans-serif;
+ }
+
+ p {
+     font-family: Arial, Helvetica, sans-serif;
+     background-color: floralwhite;
+     /*
+     padding-top: 40px;
+     padding-right: 70px;
+     padding-bottom: 40px;
+     padding-left: 70px;
+     padding: 40px 70px 40px 70px;
+     padding: 40px 70px;
+    */
+     padding: 20px;
+     /*
+     margin-top: 100px;
+     margin-right: 50px;
+     margin-bottom: 200px;
+     margin-left: 50px; 
+     margin: 50px 30px 50px 30px;
+     margin: 50px 30px;*/
+     margin: 35px;
+     border-top: orange 2px double;
+     border-right: green 8px dotted;
+     border-bottom: red 5px solid;
+     border-left: 3px blue dashed ;
+   
+ }
+
+ #logo{
+    width: 150px;
+    height: 150px;
+    background-color: tomato;
+    text-align: center;
+    line-height: 150px;
+    font-size: 60px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+    border-radius: 60px 0;
+    box-shadow: 0 0 10px 0px #000;
+    text-shadow: 0 0 5px #000000;
+   outline: 2px dashed #FFFFFF;
+outline-offset: -15px;
+
+    transition: all 1s ease;
+ }
+ #logo:hover{
+         cursor:pointer;
+         background-color: darkred;
+          font-size: 100px;
+          color: yellow;
+
+        transform: scale(1.5) rotate(720deg);
+      
+        transition: all 1s ease;
+ }
+ header{
+    padding: 15px;
+    /*background: antiquewhite url(../img/cafe.avif) no-repeat center !important;*/
+    background-size: 200px !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+ }
+
+ header h1{
+   color: white;
+
+ }
+section{
+   display: flex;
+   flex-wrap: wrap;
+   column-gap: 2%;
+}
+
+ section h1{
+   background-color: tomato;
+   color: white;
+   text-transform: none;
+  
+    padding: 20px;
+    border-bottom: solid 3px black;
+     width: 100%;
+ }
+ article{
+ width: 49%;
+ }
+
+ section article h1{
+   background-color: darkred;
+ }
+
+ img{
+   border: solid 8px white;
+-webkit-box-shadow: 0 0 20px 3px #140106;
+box-shadow: 0 0 20px 3px #140106;
+width: 100%;
+ }
+
+ .destacado{
+    background-color: tomato;
+    color: white;
+    text-align: right;
+    font-style: italic;
+    text-transform: capitalize;
+ }
+
+ /*
+ h1, h2, h3, h4, h5{
+   color: blue;
+ }
+  */
+
+
+/* --- ESTILOS VISUALES ORIGINALES --- */
+nav.mainmenu {
+    background-color: tomato; /* Tu color original */
+    padding: 8px;
+    display: flex;
+    justify-content: space-between; /* Para que el logo/botón y links se separen */
+    align-items: center;
+    position: relative;
+    z-index: 100;
+}
+
+.nav-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-links li {
+    margin-right: 10px;
+}
+
+/* Tus botones con degradado */
+.nav-links a:link, .nav-links a:visited {
+    color: rgb(0, 0, 0);
+    padding: 5px 10px;
+    text-decoration: none;
+    transition: all 0.5s ease;
+    display: block;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    /* Tu degradado original */
+    background: linear-gradient(to bottom, rgba(252,234,187,1) 0%, rgba(252,205,77,1) 50%, rgba(248,181,0,1) 51%, rgba(251,223,147,1) 100%);
+    border-radius: 4px;
+}
+
+.nav-links a:hover {
+    background: black;
+    color: white;
+}
+
+/* --- BOTÓN HAMBURGUESA (Solo se verá en móviles) --- */
+.menu-toggle {
+    display: none; /* Escondido en PC */
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 5px;
+}
+
+.bar {
+    height: 3px;
+    width: 25px;
+    background-color: black; /* Color de las rayitas */
+    margin: 3px 0;
+    border-radius: 10px;
+}
+
+/* --- LÓGICA RESPONSIVE (Móviles) --- */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex; /* Aparece el botón */
+    }
+
+    .nav-links {
+        display: none; /* Escondemos el menú */
+        flex-direction: column;
+        position: absolute;
+        top: 100%; /* Aparece justo debajo del nav */
+        left: 0;
+        width: 100%;
+        background-color: tomato;
+        padding: 10px 0;
+        box-shadow: 0 4px 5px rgba(0,0,0,0.2);
+    }
+
+    .nav-links.active {
+        display: flex; /* Se muestra al hacer clic */
+    }
+
+    .nav-links li {
+        margin: 5px 0;
+        text-align: center;
+        width: 100%;
+    }
+    
+    .nav-links li a {
+        margin: 0 20px; /* Margen lateral en móvil */
+    }
+}
+
+/*** carrusel */
+/* Contenedor principal del aside */
+.publicidad-container {
+    padding: 20px;
+    text-align: center;
+    background-color: #f9f9f9;
+    border-left: 2px solid tomato;
+}
+
+.publicidad-container h2 {
+    font-size: 1.2rem;
+    color: chocolate;
+    margin-bottom: 15px;
+}
+
+/* Contenedor principal del carrusel */
+.carrusel {
+    position: relative;
+    width: 100%; /* Ocupa todo el ancho disponible del aside */
+    height: 400px; /* Alto fijo solicitado */
+    margin: 0 auto;
+    overflow: hidden;
+    border: 5px solid white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.carrusel-fotos {
+    display: flex;
+    height: 100%; /* Que el contenedor de fotos llene los 400px */
+    transition: transform 0.5s ease-in-out;
+}
+
+.foto-carrusel {
+    min-width: 100%;
+    height: 400px; /* Forzamos el alto */
+    display: block;
+    
+    /* ESTO ES LO MÁS IMPORTANTE */
+    object-fit: cover; /* Escala la imagen para llenar el espacio sin deformarse */
+    object-position: center; /* Centra la imagen y prioriza mostrar la parte inferior */
+}
+
+/* Ajustamos los botones para que no se pierdan con el nuevo alto */
+.btn-carrusel {
+    z-index: 10; /* Para que siempre estén por encima de las fotos */
+}
+
+/* Botones de flecha */
+.btn-carrusel {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 99, 71, 0.7); /* Tomato con transparencia */
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50%;
+    font-size: 18px;
+}
+
+.btn-carrusel:hover {
+    background-color: tomato;
+}
+
+.btn-izq { left: 5px; }
+.btn-der { right: 5px; }
+
+@media (max-width: 768px) {
+    .carrusel, .foto-carrusel {
+        height: 250px; /* Un poco más bajo en celulares para mejor lectura */
+    }
+}
+
+/* Estilos del contador */
+.countdown-container {
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    border: 2px dashed tomato;
+    margin: 20px 0;
+}
+
+#countdown {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Esto lo hace responsive */
+    gap: 10px;
+    width: 100%;
+}
+
+.time-box {
+    flex: 1; /* Cada caja crece para ocupar el espacio */
+    min-width: 80px;
+    padding: 15px;
+    background: linear-gradient(to bottom, rgba(252,234,187,1) 0%, rgba(252,205,77,1) 50%, rgba(248,181,0,1) 51%, rgba(251,223,147,1) 100%);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-box span {
+    font-size: 2.5rem;
+    font-weight: bold;
+    font-family: 'Impact', sans-serif;
+    color: #333;
+}
+
+.time-box small {
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: darkred;
+}
+
+/* Ajuste para móviles muy pequeños */
+@media (max-width: 480px) {
+    .time-box span {
+        font-size: 1.8rem;
+    }
+}
